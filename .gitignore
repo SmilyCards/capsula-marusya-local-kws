@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pcm
+*.wav
+*.f32
+*.so
+*.dll
+voice.env
+*.log
+*.pid
+.env
+!models/model.bin
